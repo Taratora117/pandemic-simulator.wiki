@@ -1,0 +1,1 @@
+Welcome to the pandemic-simulator wiki, here you can find information about the simulator and how to use it!
